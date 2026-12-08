@@ -1,7 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>    
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,11 +7,12 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <style>
-        body { background-color: #0a0a0a; color: #f5f5f5; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        body { background-color: #0a0a0a; color: #f5f5f5; font-family: 'Inter', sans-serif; }
         .glass { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); }
         .glass-hover:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(168, 85, 247, 0.4); }
     </style>
 </head>
+<body class="antialiased selection:bg-purple-500 selection:text-white">
 
     <!-- Top Sticky Navigation Bar -->
     <nav class="sticky top-0 z-40 backdrop-blur-md bg-[#0a0a0a]/80 border-b border-white/10">
@@ -32,10 +31,6 @@
             </div>
         </div>
     </nav>
-                </a>
-            </div>
-    </nav>
-<body class="antialiased selection:bg-purple-500 selection:text-white">
 
     <!-- Hero Section -->
     <header class="max-w-5xl mx-auto px-6 pt-16 pb-12 text-center">
@@ -62,10 +57,9 @@
             <span class="glass px-4 py-1.5 rounded-lg">Premiere Pro</span>
             <span class="glass px-4 py-1.5 rounded-lg">After Effects</span>
             <span class="glass px-4 py-1.5 rounded-lg">DaVinci Resolve</span>
-        
         </div>
 
-        <!-- 2. कामाचे आकडे (Stats Section) -->
+        <!-- Stats Section -->
         <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
             <div class="glass p-5 rounded-2xl">
                 <div class="text-3xl font-extrabold text-purple-400">100+</div>
@@ -89,8 +83,6 @@
                 View Packages
             </a>
         </div>
-
-        
     </header>
 
     <!-- 1. Before & After Section -->
@@ -100,30 +92,24 @@
         </div>
         <h2 class="text-2xl md:text-3xl font-bold mb-2">✨ Raw Footage vs. Final Edit</h2>
         <p class="text-gray-400 mb-8">See how raw clips turn into high-retention visual stories with color grading, SFX & motion graphics.</p>
-        <div id="before-after-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <p class="text-gray-500"></p>
-        </div>
+        <div id="before-after-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
     </section>
 
     <!-- Short-Form Section -->
-    <section class="max-w-5xl mx-auto px-6 py-12">
+    <section id="work" class="max-w-5xl mx-auto px-6 py-12">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">⚡ Short-Form Edits (Reels & Shorts)</h2>
         <p class="text-gray-400 mb-8">Fast-paced hooks, dynamic motion captions & sound design.</p>
-        <div id="short-form-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            <p class="text-gray-500"></p>
-        </div>
+        <div id="short-form-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"></div>
     </section>
 
     <!-- Long-Form Section -->
     <section class="max-w-5xl mx-auto px-6 py-12">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">🎬 YouTube Long-Form</h2>
         <p class="text-gray-400 mb-8">Narrative pacing, B-roll storytelling & clean audio mastering.</p>
-        <div id="long-form-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <p class="text-gray-500"></p>
-        </div>
+        <div id="long-form-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
     </section>
 
-    <!-- 3. Simple Pricing Section (Purple Glass Theme & Animated Icons) -->
+    <!-- 3. Simple Pricing Section -->
     <section id="services" class="max-w-5xl mx-auto px-6 py-16">
         <div class="mb-10">
             <span class="text-xs font-bold uppercase tracking-widest text-purple-400">PRICING</span>
@@ -159,7 +145,7 @@
                 </a>
             </div>
 
-            <!-- Card 2: Video Editing (up to 3 min) -->
+            <!-- Card 2: Video Editing -->
             <div class="group glass glass-hover rounded-2xl p-6 flex flex-col justify-between transition">
                 <div>
                     <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 border border-purple-500/20 flex items-center justify-center mb-4 text-xl transition-transform duration-300 ease-out group-hover:scale-125 group-hover:-rotate-12">
@@ -246,7 +232,8 @@
                     Order on WhatsApp →
                 </a>
             </div>
-<!-- Card 6: AI Video Editing -->
+
+            <!-- Card 6: AI Video Editing -->
             <div class="group glass glass-hover rounded-2xl p-6 flex flex-col justify-between transition">
                 <div>
                     <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 border border-purple-500/20 flex items-center justify-center mb-4 text-xl transition-transform duration-300 ease-out group-hover:scale-125 group-hover:-rotate-12">
@@ -266,19 +253,19 @@
                    class="mt-6 block text-center bg-purple-600 hover:bg-purple-700 text-white text-sm font-semibold py-2.5 rounded-lg transition">
                     Order on WhatsApp →
                 </a>
+            </div>
+
         </div>
     </section>
 
-    <!-- उजव्या कोपऱ्यात खाली तरंगणारे Floating WhatsApp बटन -->
+    <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/919372688596?text=Hi,%20I%20visited%20your%20portfolio%20and%20want%20to%20discuss%20a%20project!" 
        target="_blank" 
        class="fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-sm px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2 transition">
         💬 WhatsApp
     </a>
-        </div>
-    </section>
 
-<!-- Client Section -->
+    <!-- Client Testimonials Section -->
     <section id="reviews" class="max-w-5xl mx-auto px-6 py-16 border-t border-white/10">
         <div class="mb-10">
             <span class="text-xs font-bold uppercase tracking-widest text-purple-400">TESTIMONIALS</span>
@@ -289,7 +276,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Review 1 -->
             <div class="glass rounded-2xl p-6 flex flex-col justify-between">
                 <div>
                     <div class="text-amber-400 text-sm mb-3">★★★★★</div>
@@ -303,7 +289,6 @@
                 </div>
             </div>
 
-            <!-- Review 2 -->
             <div class="glass rounded-2xl p-6 flex flex-col justify-between">
                 <div>
                     <div class="text-amber-400 text-sm mb-3">★★★★★</div>
@@ -317,7 +302,6 @@
                 </div>
             </div>
 
-            <!-- Review 3 -->
             <div class="glass rounded-2xl p-6 flex flex-col justify-between">
                 <div>
                     <div class="text-amber-400 text-sm mb-3">★★★★★</div>
@@ -333,7 +317,7 @@
         </div>
     </section>
 
-    <!-- FAQ Section (Purple Glass Accordion) -->
+    <!-- FAQ Section -->
     <section id="faq" class="max-w-3xl mx-auto px-6 py-16">
         <div class="text-center mb-10">
             <span class="text-xs font-bold uppercase tracking-widest text-purple-400">FAQ</span>
@@ -343,7 +327,6 @@
         </div>
 
         <div class="space-y-4">
-            <!-- Q1 -->
             <details class="group glass rounded-xl p-5 cursor-pointer">
                 <summary class="flex items-center justify-between font-semibold text-white list-none">
                     <span>How do I send my raw footage?</span>
@@ -354,7 +337,6 @@
                 </p>
             </details>
 
-            <!-- Q2 -->
             <details class="group glass rounded-xl p-5 cursor-pointer">
                 <summary class="flex items-center justify-between font-semibold text-white list-none">
                     <span>What is the delivery time for edits?</span>
@@ -365,7 +347,6 @@
                 </p>
             </details>
 
-            <!-- Q3 -->
             <details class="group glass rounded-xl p-5 cursor-pointer">
                 <summary class="flex items-center justify-between font-semibold text-white list-none">
                     <span>How many revisions are included?</span>
@@ -376,7 +357,6 @@
                 </p>
             </details>
 
-            <!-- Q4 -->
             <details class="group glass rounded-xl p-5 cursor-pointer">
                 <summary class="flex items-center justify-between font-semibold text-white list-none">
                     <span>What are the payment terms?</span>
@@ -389,13 +369,13 @@
         </div>
     </section>
     
-    <!-- Contact Footer (WhatsApp & Instagram) -->
+    <!-- Contact Footer -->
     <footer id="contact" class="max-w-5xl mx-auto px-6 py-20 text-center border-t border-white/10 mt-12">
         <h2 class="text-3xl font-bold">Ready to scale your content?</h2>
         <p class="text-gray-400 mt-2">DM me on WhatsApp or Instagram to discuss your next project.</p>
         
         <div class="mt-8 flex flex-wrap justify-center gap-4">
-            <a href="https://wa.me/9372688596?text=Hi,%20I%20saw%20your%20video%20editing%20portfolio%20and%20want%20to%20work%20with%20you!" 
+            <a href="https://wa.me/919372688596?text=Hi,%20I%20saw%20your%20video%20editing%20portfolio%20and%20want%20to%20work%20with%20you!" 
                target="_blank" 
                class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl font-semibold transition flex items-center gap-2">
                 💬 Chat on WhatsApp
@@ -408,50 +388,48 @@
             </a>
         </div>
 
-       <p class="text-xs text-gray-600 mt-12">
-    © 2026 Aniket. All rights reserved. • 
-    <button onclick="openAdminModal()" class="text-gray-500 hover:text-purple-400 underline cursor-pointer">Admin</button>
-</p>
+        <p class="text-xs text-gray-600 mt-12">
+            © 2026 Aniket. All rights reserved. • 
+            <button type="button" onclick="openAdminModal()" class="text-gray-500 hover:text-purple-400 underline cursor-pointer">Admin</button>
+        </p>
     </footer>
 
-   <!-- Admin Login & Dashboard Modal (Mobile Friendly) -->
+    <!-- Admin Login & Dashboard Modal -->
     <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
         <div class="bg-[#141416] border border-purple-500/30 rounded-2xl w-full max-w-md p-6 relative shadow-2xl max-h-[90vh] overflow-y-auto">
             
-            <!-- Close Button -->
-            <button onclick="closeAdminModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xl">✕</button>
+            <button type="button" onclick="closeAdminModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xl">✕</button>
 
             <!-- 1. Login Form -->
             <div id="admin-login-view">
                 <h3 class="text-2xl font-bold text-white">🔐 Admin Login</h3>
                 <p class="text-xs text-gray-400 mt-1">Login to add or manage portfolio videos.</p>
                 
-                <form onsubmit="handleAdminLogin(event)" class="mt-6 space-y-4">
+                <div class="mt-6 space-y-4">
                     <div>
                         <label class="text-xs text-gray-400">Admin Email</label>
-                        <input type="email" id="admin-email" required placeholder="email id"
+                        <input type="email" id="admin-email" required placeholder="aniketpalav354@gmail.com"
                                class="w-full mt-1 bg-black/50 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:border-purple-500 outline-none">
                     </div>
                     <div>
                         <label class="text-xs text-gray-400">Password</label>
-                        <input type="password" id="admin-password" required placeholder="password"
+                        <input type="password" id="admin-password" required placeholder="••••••••"
                                class="w-full mt-1 bg-black/50 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:border-purple-500 outline-none">
                     </div>
                     <p id="login-error" class="text-xs text-rose-400 hidden"></p>
                     <button type="button" id="login-submit-btn" onclick="handleAdminLogin()" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-semibold py-2.5 rounded-xl transition cursor-pointer">
-    Login to Dashboard
-</button>
-                </form>
+                        Login to Dashboard
+                    </button>
+                </div>
             </div>
 
             <!-- 2. Admin Dashboard (After Login) -->
             <div id="admin-dashboard-view" class="hidden">
                 <div class="flex items-center justify-between border-b border-white/10 pb-3">
                     <h3 class="text-xl font-bold text-white">⚡ Add New Video</h3>
-                    <button onclick="handleAdminLogout()" class="text-xs text-rose-400 hover:underline mr-6">Logout</button>
+                    <button type="button" onclick="handleAdminLogout()" class="text-xs text-rose-400 hover:underline mr-6">Logout</button>
                 </div>
 
-                <!-- Add Video Form -->
                 <form onsubmit="handleAddVideo(event)" class="mt-4 space-y-3">
                     <div>
                         <label class="text-xs text-gray-400">Video Title</label>
@@ -482,12 +460,9 @@
                     </button>
                 </form>
 
-                <!-- Manage / Delete Existing Videos -->
                 <div class="mt-6 pt-4 border-t border-white/10">
                     <h4 class="text-sm font-bold text-gray-300 mb-3">Manage Existing Videos</h4>
-                    <div id="admin-video-list" class="space-y-2 max-h-48 overflow-y-auto pr-1">
-                        <!-- Videos will load here -->
-                    </div>
+                    <div id="admin-video-list" class="space-y-2 max-h-48 overflow-y-auto pr-1"></div>
                 </div>
             </div>
 
@@ -495,8 +470,9 @@
     </div>
 
     <script>
-        const SUPABASE_URL = 'https://esqasfpnjkcuzfghnzrd.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_I9ygyw3EAqPNBWq__hNNfA_AfFQ8Mib';
+        // ⚠️ येथे तुमच्या 'main' प्रोजेक्टची खरी Project URL आणि Key नक्की पेस्ट करा!
+        const SUPABASE_URL = 'तुमच्या_MAIN_प्रोजेक्टची_URL_येथे_टाका';
+        const SUPABASE_ANON_KEY = 'तुमच्या_MAIN_प्रोजेक्टची_KEY_येथे_टाका';
 
         let supabaseClient = null;
         try {
@@ -692,4 +668,3 @@ const SUPABASE_ANON_KEY = 'sb_publishable_I9ygyw3EAqPNBWq__hNNfA_AfFQ8Mib';
     </script>
 </body>
 </html>
-
